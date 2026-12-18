@@ -1,20 +1,115 @@
-[![Vinita Mathreja](vinita-github-card.png)](https://github.com/vinita-byte)
+<div align="center">
 
-# 💫 About Me:
-🔭 I'm currently working on<br>Growing WhatTheWeb — an India-focused publication covering AI, crypto, and emerging tech — and shipping a daily practice of small web apps for designers and creators<br>🤝 I'm looking to collaborate on<br>GEO/AEO content systems, Claude Skills workflows, and crypto-native creative IP (animation + Web3 crossover projects)<br>🧰 I'm looking for help with<br>React/WebGL bundling into WordPress, and scaling automated content pipelines without losing quality<br>🌱 I'm currently learning<br>Building production-grade Claude Skills (from banner design to video reframing), and the mechanics of tokenized stocks and on-chain narratives<br>💬 Ask me about<br>Crypto marketing for Indian audiences, GEO-optimized content, or how to turn a character design bible into monetizable IP<br>⚡ Fun fact<br>I've got an animated mascot (Ganji Chudail) and a Claude Skills library doing more shipping than most dev teams I know 😄
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · vinita-byte</sub></p>
+<h1>Vinita mathreja</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>I build small web apps and Claude Skills with generative AI. Founder of WhatTheWeb, where I write practical AI guides.</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Mumbai · Building at WhatTheWeb</sub></p>
+<p><a href="https://github.com/vinita-byte">GitHub</a> &nbsp;·&nbsp; <a href="https://whattheweb.co.in/">Website</a> &nbsp;·&nbsp; <a href="https://x.com/Alpha_chain_">X</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/67910542?v=4" width="180" alt="Vinita mathreja GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
+<h2>What teams can evaluate quickly</h2>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/whattheweb_official) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/vinitamathreja) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vinita.kavish@gmail.com) 
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · TypeScript · HTML · JavaScript</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>56 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>307 contributions · 74 active days</p></td>
+</tr>
+</table>
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Sentry](https://img.shields.io/badge/sentry-%23362D59.svg?style=for-the-badge&logo=sentry&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=vinita-byte&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=vinita-byte&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=vinita-byte&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p><sub>I build small web apps and Claude Skills with generative AI. Founder of WhatTheWeb, where I write practical AI guides.</sub></p>
 
----
-[![](https://komarev.com/ghpvc/?username=vinita-byte&icon=0&color=0)](https://visitcount.itsvg.in)
+<h2>Proof at a glance</h2>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>56</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>307</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
+
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vinita-byte"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=vinita-byte&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F67910542%3Fv%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=vinita-byte&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F67910542%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Vinita mathreja GitHub proof metrics" />
+</picture></a>
+</p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=vinita-byte&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F67910542%3Fv%3D4&repos=vinita-byte%2Fwebverse%2Cvinita-byte%2FAI-Harness---Groq-model-%2Cvinita-byte%2Fw2-term-banner-skill%2Cvinita-byte%2FInvestopedia-style-Definition-Banner-Design-Skill-&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=vinita-byte&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F67910542%3Fv%3D4&repos=vinita-byte%2Fwebverse%2Cvinita-byte%2FAI-Harness---Groq-model-%2Cvinita-byte%2Fw2-term-banner-skill%2Cvinita-byte%2FInvestopedia-style-Definition-Banner-Design-Skill-&v=recruiter-projects-1&mode=dark" width="100%" alt="Vinita mathreja selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/vinita-byte/webverse">webverse</a></h3>
+<p>A selected public project.</p>
+<p><sub>TypeScript · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/vinita-byte/webverse">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/vinita-byte/AI-Harness---Groq-model-">AI-Harness---Groq-model-</a></h3><p>A content engine for whattheweb brand - test version</p><p><sub>Open source · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/vinita-byte/w2-term-banner-skill">w2-term-banner-skill</a></h3><p>A Claude skill that turns any AI term into an on-brand W2 explainer banner, with a hand-drawn illustration and a one-line definition, exported as PNG</p><p><sub>Open source · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/vinita-byte/Investopedia-style-Definition-Banner-Design-Skill-">Investopedia-style-Definition-Banner-Design-Skill-</a></h3><p>A Claude skill that creates definition-card banners: a hand-inked visual pun beside a term, its phonetic spelling and a one-line definition, in a snow</p><p><sub>Open source · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=vinita-byte&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F67910542%3Fv%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=vinita-byte&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F67910542%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Vinita mathreja technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>49% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>13% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>13% of public code</sub></td>
+<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>13% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>4% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=vinita-byte&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F67910542%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=vinita-byte&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F67910542%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Vinita mathreja contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/vinita-byte">GitHub</a><br /><a href="https://whattheweb.co.in/">Website</a><br /><a href="https://x.com/Alpha_chain_">X</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Vinita mathreja · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vinita-byte">GitSkins</a></sub></p>
